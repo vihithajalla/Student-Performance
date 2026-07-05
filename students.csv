@@ -1,0 +1,1001 @@
+student_id,name,class,subject,marks,assignment_score,attendance_pct,term
+1,Student_1,11-A,Math,67.7,74.5,83.2,Term 1
+1,Student_1,11-A,Science,56.5,55.9,83.2,Term 1
+1,Student_1,11-A,English,47.8,45.3,83.2,Term 1
+1,Student_1,11-A,Computer Science,67.0,62.4,83.2,Term 1
+1,Student_1,11-A,History,64.5,63.7,83.2,Term 1
+2,Student_2,10-B,Math,57.4,52.7,72.7,Term 1
+2,Student_2,10-B,Science,41.0,45.8,72.7,Term 1
+2,Student_2,10-B,English,68.5,60.8,72.7,Term 1
+2,Student_2,10-B,Computer Science,,54.8,72.7,Term 1
+2,Student_2,10-B,History,56.3,45.6,72.7,Term 1
+3,Student_3,11-A,Math,53.5,55.3,89.6,Term 1
+3,Student_3,11-A,Science,57.1,61.2,89.6,Term 1
+3,Student_3,11-A,English,51.4,51.2,89.6,Term 1
+3,Student_3,11-A,Computer Science,54.5,57.8,89.6,Term 1
+3,Student_3,11-A,History,52.6,52.4,89.6,Term 1
+4,Student_4,10-B,Math,65.1,59.8,96.4,Term 1
+4,Student_4,10-B,Science,71.8,65.7,96.4,Term 1
+4,Student_4,10-B,English,66.9,57.1,96.4,Term 1
+4,Student_4,10-B,Computer Science,54.6,55.6,96.4,Term 1
+4,Student_4,10-B,History,71.1,72.0,96.4,Term 1
+5,Student_5,11-B,Math,84.5,92.7,100.0,Term 1
+5,Student_5,11-B,Science,86.1,86.5,100.0,Term 1
+5,Student_5,11-B,English,70.3,74.0,100.0,Term 1
+5,Student_5,11-B,Computer Science,,73.1,100.0,Term 1
+5,Student_5,11-B,History,82.1,80.7,100.0,Term 1
+6,Student_6,10-A,Math,85.8,89.6,91.0,Term 1
+6,Student_6,10-A,Science,77.0,73.9,91.0,Term 1
+6,Student_6,10-A,English,66.6,72.1,91.0,Term 1
+6,Student_6,10-A,Computer Science,77.2,75.2,91.0,Term 1
+6,Student_6,10-A,History,88.1,83.6,91.0,Term 1
+7,Student_7,11-B,Math,75.8,75.4,64.8,Term 1
+7,Student_7,11-B,Science,77.0,80.6,64.8,Term 1
+7,Student_7,11-B,English,67.0,62.8,64.8,Term 1
+7,Student_7,11-B,Computer Science,72.0,67.2,64.8,Term 1
+7,Student_7,11-B,History,74.4,73.9,64.8,Term 1
+8,Student_8,10-A,Math,66.4,68.2,60.5,Term 1
+8,Student_8,10-A,Science,80.0,77.4,60.5,Term 1
+8,Student_8,10-A,English,61.7,59.2,60.5,Term 1
+8,Student_8,10-A,Computer Science,75.5,77.1,60.5,Term 1
+8,Student_8,10-A,History,63.9,66.5,60.5,Term 1
+9,Student_9,10-B,Math,64.2,59.9,86.3,Term 1
+9,Student_9,10-B,Science,64.7,67.1,86.3,Term 1
+9,Student_9,10-B,English,56.0,50.9,86.3,Term 1
+9,Student_9,10-B,Computer Science,67.8,61.6,86.3,Term 1
+9,Student_9,10-B,History,82.4,81.6,86.3,Term 1
+10,Student_10,10-B,Math,77.2,67.0,80.0,Term 1
+10,Student_10,10-B,Science,67.9,74.9,80.0,Term 1
+10,Student_10,10-B,English,75.3,66.9,80.0,Term 1
+10,Student_10,10-B,Computer Science,66.9,61.9,80.0,Term 1
+10,Student_10,10-B,History,76.2,74.1,80.0,Term 1
+11,Student_11,10-B,Math,74.2,67.1,77.6,Term 1
+11,Student_11,10-B,Science,67.0,76.9,77.6,Term 1
+11,Student_11,10-B,English,80.1,70.4,77.6,Term 1
+11,Student_11,10-B,Computer Science,58.2,59.1,77.6,Term 1
+11,Student_11,10-B,History,53.8,50.4,77.6,Term 1
+12,Student_12,10-B,Math,90.2,100.0,71.0,Term 1
+12,Student_12,10-B,Science,77.6,74.7,71.0,Term 1
+12,Student_12,10-B,English,86.3,83.8,71.0,Term 1
+12,Student_12,10-B,Computer Science,73.1,73.4,71.0,Term 1
+12,Student_12,10-B,History,77.0,79.4,71.0,Term 1
+13,Student_13,10-A,Math,75.5,80.2,56.8,Term 1
+13,Student_13,10-A,Science,65.0,68.3,56.8,Term 1
+13,Student_13,10-A,English,86.6,88.6,56.8,Term 1
+13,Student_13,10-A,Computer Science,66.7,64.0,56.8,Term 1
+13,Student_13,10-A,History,71.8,73.7,56.8,Term 1
+14,Student_14,10-A,Math,54.1,60.1,76.8,Term 1
+14,Student_14,10-A,Science,76.0,71.7,76.8,Term 1
+14,Student_14,10-A,English,70.6,76.6,76.8,Term 1
+14,Student_14,10-A,Computer Science,67.4,71.7,76.8,Term 1
+14,Student_14,10-A,History,67.0,60.9,76.8,Term 1
+15,Student_15,10-B,Math,61.2,61.1,80.4,Term 1
+15,Student_15,10-B,Science,82.6,78.9,80.4,Term 1
+15,Student_15,10-B,English,64.2,69.7,80.4,Term 1
+15,Student_15,10-B,Computer Science,76.9,92.2,80.4,Term 1
+15,Student_15,10-B,History,61.3,64.9,80.4,Term 1
+16,Student_16,10-B,Math,71.8,75.9,83.1,Term 1
+16,Student_16,10-B,Science,69.6,76.9,83.1,Term 1
+16,Student_16,10-B,English,67.4,81.0,83.1,Term 1
+16,Student_16,10-B,Computer Science,74.6,70.3,83.1,Term 1
+16,Student_16,10-B,History,,63.4,83.1,Term 1
+17,Student_17,11-B,Math,49.9,52.4,71.1,Term 1
+17,Student_17,11-B,Science,46.3,48.0,71.1,Term 1
+17,Student_17,11-B,English,64.2,72.0,71.1,Term 1
+17,Student_17,11-B,Computer Science,39.7,36.7,71.1,Term 1
+17,Student_17,11-B,History,46.4,37.6,71.1,Term 1
+18,Student_18,10-B,Math,84.1,92.9,83.5,Term 1
+18,Student_18,10-B,Science,80.9,76.8,83.5,Term 1
+18,Student_18,10-B,English,87.5,87.8,83.5,Term 1
+18,Student_18,10-B,Computer Science,86.0,91.4,83.5,Term 1
+18,Student_18,10-B,History,71.4,78.3,83.5,Term 1
+19,Student_19,10-A,Math,64.4,57.2,60.7,Term 1
+19,Student_19,10-A,Science,49.6,52.1,60.7,Term 1
+19,Student_19,10-A,English,57.8,54.3,60.7,Term 1
+19,Student_19,10-A,Computer Science,59.6,57.6,60.7,Term 1
+19,Student_19,10-A,History,74.2,70.8,60.7,Term 1
+20,Student_20,11-A,Math,100.0,91.9,69.7,Term 1
+20,Student_20,11-A,Science,92.4,97.9,69.7,Term 1
+20,Student_20,11-A,English,96.7,91.4,69.7,Term 1
+20,Student_20,11-A,Computer Science,90.5,93.9,69.7,Term 1
+20,Student_20,11-A,History,90.4,91.5,69.7,Term 1
+21,Student_21,10-A,Math,57.2,59.4,65.7,Term 1
+21,Student_21,10-A,Science,52.9,43.0,65.7,Term 1
+21,Student_21,10-A,English,56.5,60.7,65.7,Term 1
+21,Student_21,10-A,Computer Science,77.6,74.2,65.7,Term 1
+21,Student_21,10-A,History,51.0,49.3,65.7,Term 1
+22,Student_22,10-B,Math,86.8,95.0,96.1,Term 1
+22,Student_22,10-B,Science,73.1,82.4,96.1,Term 1
+22,Student_22,10-B,English,77.9,71.5,96.1,Term 1
+22,Student_22,10-B,Computer Science,81.9,91.2,96.1,Term 1
+22,Student_22,10-B,History,83.6,78.9,96.1,Term 1
+23,Student_23,11-A,Math,57.5,58.2,57.3,Term 1
+23,Student_23,11-A,Science,60.8,64.6,57.3,Term 1
+23,Student_23,11-A,English,76.3,78.4,57.3,Term 1
+23,Student_23,11-A,Computer Science,65.4,66.1,57.3,Term 1
+23,Student_23,11-A,History,70.2,72.9,57.3,Term 1
+24,Student_24,11-B,Math,100.0,90.2,73.3,Term 1
+24,Student_24,11-B,Science,,89.8,73.3,Term 1
+24,Student_24,11-B,English,90.3,87.2,73.3,Term 1
+24,Student_24,11-B,Computer Science,86.4,83.9,73.3,Term 1
+24,Student_24,11-B,History,83.3,87.6,73.3,Term 1
+25,Student_25,11-B,Math,62.5,62.1,89.5,Term 1
+25,Student_25,11-B,Science,41.2,48.1,89.5,Term 1
+25,Student_25,11-B,English,73.9,82.3,89.5,Term 1
+25,Student_25,11-B,Computer Science,54.0,55.9,89.5,Term 1
+25,Student_25,11-B,History,62.8,55.2,89.5,Term 1
+26,Student_26,11-A,Math,85.6,86.9,81.2,Term 1
+26,Student_26,11-A,Science,88.9,93.6,81.2,Term 1
+26,Student_26,11-A,English,84.6,89.4,81.2,Term 1
+26,Student_26,11-A,Computer Science,86.9,91.2,81.2,Term 1
+26,Student_26,11-A,History,86.6,83.6,81.2,Term 1
+27,Student_27,10-B,Math,63.7,63.6,99.5,Term 1
+27,Student_27,10-B,Science,72.1,68.1,99.5,Term 1
+27,Student_27,10-B,English,59.0,60.3,99.5,Term 1
+27,Student_27,10-B,Computer Science,85.0,87.1,99.5,Term 1
+27,Student_27,10-B,History,71.2,71.7,99.5,Term 1
+28,Student_28,10-B,Math,68.5,69.7,75.8,Term 1
+28,Student_28,10-B,Science,60.7,53.7,75.8,Term 1
+28,Student_28,10-B,English,66.6,65.5,75.8,Term 1
+28,Student_28,10-B,Computer Science,74.8,82.2,75.8,Term 1
+28,Student_28,10-B,History,79.2,78.4,75.8,Term 1
+29,Student_29,11-A,Math,61.0,51.4,70.1,Term 1
+29,Student_29,11-A,Science,56.3,60.1,70.1,Term 1
+29,Student_29,11-A,English,53.9,57.6,70.1,Term 1
+29,Student_29,11-A,Computer Science,40.6,44.4,70.1,Term 1
+29,Student_29,11-A,History,45.1,32.8,70.1,Term 1
+30,Student_30,10-A,Math,66.9,71.9,83.3,Term 1
+30,Student_30,10-A,Science,70.2,70.4,83.3,Term 1
+30,Student_30,10-A,English,84.6,86.6,83.3,Term 1
+30,Student_30,10-A,Computer Science,62.9,72.2,83.3,Term 1
+30,Student_30,10-A,History,76.0,85.1,83.3,Term 1
+31,Student_31,11-B,Math,67.9,66.7,83.4,Term 1
+31,Student_31,11-B,Science,67.0,64.6,83.4,Term 1
+31,Student_31,11-B,English,65.2,73.2,83.4,Term 1
+31,Student_31,11-B,Computer Science,68.9,64.5,83.4,Term 1
+31,Student_31,11-B,History,64.3,60.5,83.4,Term 1
+32,Student_32,11-A,Math,84.7,81.8,100.0,Term 1
+32,Student_32,11-A,Science,69.9,72.4,100.0,Term 1
+32,Student_32,11-A,English,,75.7,100.0,Term 1
+32,Student_32,11-A,Computer Science,86.5,84.2,100.0,Term 1
+32,Student_32,11-A,History,63.4,70.2,100.0,Term 1
+33,Student_33,10-B,Math,76.8,74.4,93.3,Term 1
+33,Student_33,10-B,Science,88.2,89.3,93.3,Term 1
+33,Student_33,10-B,English,76.4,80.5,93.3,Term 1
+33,Student_33,10-B,Computer Science,82.5,86.5,93.3,Term 1
+33,Student_33,10-B,History,64.3,61.1,93.3,Term 1
+34,Student_34,10-A,Math,62.1,69.8,80.4,Term 1
+34,Student_34,10-A,Science,47.0,45.5,80.4,Term 1
+34,Student_34,10-A,English,55.6,65.8,80.4,Term 1
+34,Student_34,10-A,Computer Science,54.6,62.3,80.4,Term 1
+34,Student_34,10-A,History,55.0,60.8,80.4,Term 1
+35,Student_35,10-A,Math,77.4,75.5,100.0,Term 1
+35,Student_35,10-A,Science,75.4,78.1,100.0,Term 1
+35,Student_35,10-A,English,68.1,72.1,100.0,Term 1
+35,Student_35,10-A,Computer Science,66.7,67.9,100.0,Term 1
+35,Student_35,10-A,History,72.8,83.1,100.0,Term 1
+36,Student_36,11-A,Math,79.7,80.1,86.2,Term 1
+36,Student_36,11-A,Science,80.7,73.8,86.2,Term 1
+36,Student_36,11-A,English,54.1,53.8,86.2,Term 1
+36,Student_36,11-A,Computer Science,70.8,70.6,86.2,Term 1
+36,Student_36,11-A,History,51.2,50.7,86.2,Term 1
+37,Student_37,11-A,Math,31.2,41.3,82.6,Term 1
+37,Student_37,11-A,Science,34.4,41.9,82.6,Term 1
+37,Student_37,11-A,English,41.3,44.1,82.6,Term 1
+37,Student_37,11-A,Computer Science,42.5,50.9,82.6,Term 1
+37,Student_37,11-A,History,48.9,54.3,82.6,Term 1
+38,Student_38,11-B,Math,57.2,54.4,73.6,Term 1
+38,Student_38,11-B,Science,52.2,51.3,73.6,Term 1
+38,Student_38,11-B,English,64.1,52.7,73.6,Term 1
+38,Student_38,11-B,Computer Science,62.9,63.1,73.6,Term 1
+38,Student_38,11-B,History,67.8,73.8,73.6,Term 1
+39,Student_39,11-A,Math,56.1,56.3,76.0,Term 1
+39,Student_39,11-A,Science,61.1,61.4,76.0,Term 1
+39,Student_39,11-A,English,60.8,56.9,76.0,Term 1
+39,Student_39,11-A,Computer Science,68.9,70.2,76.0,Term 1
+39,Student_39,11-A,History,57.9,54.0,76.0,Term 1
+40,Student_40,11-A,Math,100.0,95.2,100.0,Term 1
+40,Student_40,11-A,Science,,98.1,100.0,Term 1
+40,Student_40,11-A,English,100.0,92.9,100.0,Term 1
+40,Student_40,11-A,Computer Science,100.0,94.6,100.0,Term 1
+40,Student_40,11-A,History,100.0,100.0,100.0,Term 1
+41,Student_41,11-A,Math,81.9,84.7,100.0,Term 1
+41,Student_41,11-A,Science,86.1,93.1,100.0,Term 1
+41,Student_41,11-A,English,53.4,58.7,100.0,Term 1
+41,Student_41,11-A,Computer Science,75.1,73.7,100.0,Term 1
+41,Student_41,11-A,History,58.1,61.1,100.0,Term 1
+42,Student_42,11-A,Math,67.6,66.5,81.4,Term 1
+42,Student_42,11-A,Science,66.9,63.7,81.4,Term 1
+42,Student_42,11-A,English,67.5,65.4,81.4,Term 1
+42,Student_42,11-A,Computer Science,,61.2,81.4,Term 1
+42,Student_42,11-A,History,50.5,53.9,81.4,Term 1
+43,Student_43,11-B,Math,94.6,94.2,84.3,Term 1
+43,Student_43,11-B,Science,84.7,88.9,84.3,Term 1
+43,Student_43,11-B,English,66.2,79.3,84.3,Term 1
+43,Student_43,11-B,Computer Science,76.8,79.2,84.3,Term 1
+43,Student_43,11-B,History,85.3,81.3,84.3,Term 1
+44,Student_44,11-B,Math,77.0,68.7,71.9,Term 1
+44,Student_44,11-B,Science,71.4,65.3,71.9,Term 1
+44,Student_44,11-B,English,66.7,66.9,71.9,Term 1
+44,Student_44,11-B,Computer Science,65.0,63.1,71.9,Term 1
+44,Student_44,11-B,History,80.0,77.1,71.9,Term 1
+45,Student_45,10-A,Math,77.9,80.2,69.5,Term 1
+45,Student_45,10-A,Science,63.1,70.6,69.5,Term 1
+45,Student_45,10-A,English,63.5,57.3,69.5,Term 1
+45,Student_45,10-A,Computer Science,69.0,70.8,69.5,Term 1
+45,Student_45,10-A,History,71.8,75.3,69.5,Term 1
+46,Student_46,11-B,Math,69.9,75.1,75.7,Term 1
+46,Student_46,11-B,Science,47.9,49.7,75.7,Term 1
+46,Student_46,11-B,English,,68.1,75.7,Term 1
+46,Student_46,11-B,Computer Science,63.5,70.0,75.7,Term 1
+46,Student_46,11-B,History,60.1,49.0,75.7,Term 1
+47,Student_47,10-B,Math,28.2,33.2,86.7,Term 1
+47,Student_47,10-B,Science,48.6,36.9,86.7,Term 1
+47,Student_47,10-B,English,24.8,31.9,86.7,Term 1
+47,Student_47,10-B,Computer Science,52.8,48.4,86.7,Term 1
+47,Student_47,10-B,History,36.0,38.6,86.7,Term 1
+48,Student_48,11-A,Math,82.0,83.3,100.0,Term 1
+48,Student_48,11-A,Science,76.9,72.7,100.0,Term 1
+48,Student_48,11-A,English,87.2,83.0,100.0,Term 1
+48,Student_48,11-A,Computer Science,81.2,78.8,100.0,Term 1
+48,Student_48,11-A,History,84.4,86.1,100.0,Term 1
+49,Student_49,10-A,Math,63.4,52.5,70.8,Term 1
+49,Student_49,10-A,Science,70.1,82.6,70.8,Term 1
+49,Student_49,10-A,English,61.5,76.4,70.8,Term 1
+49,Student_49,10-A,Computer Science,81.0,78.6,70.8,Term 1
+49,Student_49,10-A,History,69.9,69.2,70.8,Term 1
+50,Student_50,11-B,Math,41.5,38.9,76.9,Term 1
+50,Student_50,11-B,Science,51.3,55.5,76.9,Term 1
+50,Student_50,11-B,English,42.8,31.2,76.9,Term 1
+50,Student_50,11-B,Computer Science,51.4,64.6,76.9,Term 1
+50,Student_50,11-B,History,48.3,48.6,76.9,Term 1
+51,Student_51,11-B,Math,54.5,61.0,78.9,Term 1
+51,Student_51,11-B,Science,54.3,51.8,78.9,Term 1
+51,Student_51,11-B,English,62.7,60.7,78.9,Term 1
+51,Student_51,11-B,Computer Science,49.4,44.0,78.9,Term 1
+51,Student_51,11-B,History,63.6,56.8,78.9,Term 1
+52,Student_52,11-A,Math,59.3,51.0,75.2,Term 1
+52,Student_52,11-A,Science,74.0,74.3,75.2,Term 1
+52,Student_52,11-A,English,57.1,50.6,75.2,Term 1
+52,Student_52,11-A,Computer Science,64.7,73.0,75.2,Term 1
+52,Student_52,11-A,History,65.3,57.8,75.2,Term 1
+53,Student_53,11-A,Math,81.9,78.4,66.4,Term 1
+53,Student_53,11-A,Science,66.4,62.8,66.4,Term 1
+53,Student_53,11-A,English,74.2,66.8,66.4,Term 1
+53,Student_53,11-A,Computer Science,73.3,75.5,66.4,Term 1
+53,Student_53,11-A,History,82.5,83.4,66.4,Term 1
+54,Student_54,11-A,Math,64.8,65.6,81.6,Term 1
+54,Student_54,11-A,Science,64.0,67.4,81.6,Term 1
+54,Student_54,11-A,English,69.3,70.1,81.6,Term 1
+54,Student_54,11-A,Computer Science,90.8,85.3,81.6,Term 1
+54,Student_54,11-A,History,81.4,68.1,81.6,Term 1
+55,Student_55,11-B,Math,54.7,55.9,42.3,Term 1
+55,Student_55,11-B,Science,53.0,51.9,42.3,Term 1
+55,Student_55,11-B,English,50.9,55.6,42.3,Term 1
+55,Student_55,11-B,Computer Science,58.1,62.8,42.3,Term 1
+55,Student_55,11-B,History,67.4,56.5,42.3,Term 1
+56,Student_56,11-A,Math,73.2,75.6,71.3,Term 1
+56,Student_56,11-A,Science,67.6,71.1,71.3,Term 1
+56,Student_56,11-A,English,75.4,73.6,71.3,Term 1
+56,Student_56,11-A,Computer Science,83.0,85.3,71.3,Term 1
+56,Student_56,11-A,History,74.5,80.3,71.3,Term 1
+57,Student_57,10-A,Math,60.1,58.8,68.4,Term 1
+57,Student_57,10-A,Science,75.9,79.7,68.4,Term 1
+57,Student_57,10-A,English,67.6,71.9,68.4,Term 1
+57,Student_57,10-A,Computer Science,69.2,70.5,68.4,Term 1
+57,Student_57,10-A,History,53.0,58.7,68.4,Term 1
+58,Student_58,11-A,Math,89.9,82.9,67.2,Term 1
+58,Student_58,11-A,Science,93.8,83.0,67.2,Term 1
+58,Student_58,11-A,English,69.8,67.1,67.2,Term 1
+58,Student_58,11-A,Computer Science,91.6,91.5,67.2,Term 1
+58,Student_58,11-A,History,81.2,87.9,67.2,Term 1
+59,Student_59,11-A,Math,85.1,93.2,87.0,Term 1
+59,Student_59,11-A,Science,96.4,90.4,87.0,Term 1
+59,Student_59,11-A,English,83.1,82.0,87.0,Term 1
+59,Student_59,11-A,Computer Science,93.8,97.0,87.0,Term 1
+59,Student_59,11-A,History,99.1,100.0,87.0,Term 1
+60,Student_60,11-B,Math,74.3,65.7,70.9,Term 1
+60,Student_60,11-B,Science,79.2,81.6,70.9,Term 1
+60,Student_60,11-B,English,73.0,78.0,70.9,Term 1
+60,Student_60,11-B,Computer Science,84.3,89.4,70.9,Term 1
+60,Student_60,11-B,History,56.3,49.9,70.9,Term 1
+61,Student_61,10-B,Math,46.4,45.3,63.4,Term 1
+61,Student_61,10-B,Science,51.9,51.2,63.4,Term 1
+61,Student_61,10-B,English,51.2,58.7,63.4,Term 1
+61,Student_61,10-B,Computer Science,44.2,47.0,63.4,Term 1
+61,Student_61,10-B,History,31.2,30.6,63.4,Term 1
+62,Student_62,11-A,Math,75.3,72.0,67.0,Term 1
+62,Student_62,11-A,Science,61.8,66.8,67.0,Term 1
+62,Student_62,11-A,English,72.5,73.7,67.0,Term 1
+62,Student_62,11-A,Computer Science,76.8,75.1,67.0,Term 1
+62,Student_62,11-A,History,91.1,90.9,67.0,Term 1
+63,Student_63,10-B,Math,57.4,54.1,76.4,Term 1
+63,Student_63,10-B,Science,65.2,70.3,76.4,Term 1
+63,Student_63,10-B,English,52.9,53.2,76.4,Term 1
+63,Student_63,10-B,Computer Science,70.2,73.6,76.4,Term 1
+63,Student_63,10-B,History,66.6,73.4,76.4,Term 1
+64,Student_64,11-B,Math,70.1,71.1,63.1,Term 1
+64,Student_64,11-B,Science,68.8,62.4,63.1,Term 1
+64,Student_64,11-B,English,58.0,63.2,63.1,Term 1
+64,Student_64,11-B,Computer Science,66.3,69.7,63.1,Term 1
+64,Student_64,11-B,History,66.9,67.0,63.1,Term 1
+65,Student_65,10-B,Math,87.8,94.9,91.3,Term 1
+65,Student_65,10-B,Science,91.1,100.0,91.3,Term 1
+65,Student_65,10-B,English,98.6,100.0,91.3,Term 1
+65,Student_65,10-B,Computer Science,81.3,74.9,91.3,Term 1
+65,Student_65,10-B,History,100.0,100.0,91.3,Term 1
+66,Student_66,11-B,Math,70.3,71.8,88.1,Term 1
+66,Student_66,11-B,Science,52.6,55.5,88.1,Term 1
+66,Student_66,11-B,English,69.1,69.3,88.1,Term 1
+66,Student_66,11-B,Computer Science,73.2,69.8,88.1,Term 1
+66,Student_66,11-B,History,59.3,46.9,88.1,Term 1
+67,Student_67,10-A,Math,44.3,43.3,79.9,Term 1
+67,Student_67,10-A,Science,53.0,42.6,79.9,Term 1
+67,Student_67,10-A,English,35.8,34.3,79.9,Term 1
+67,Student_67,10-A,Computer Science,54.4,58.1,79.9,Term 1
+67,Student_67,10-A,History,38.0,41.2,79.9,Term 1
+68,Student_68,10-A,Math,82.3,77.3,82.2,Term 1
+68,Student_68,10-A,Science,77.8,76.7,82.2,Term 1
+68,Student_68,10-A,English,69.5,72.9,82.2,Term 1
+68,Student_68,10-A,Computer Science,60.9,62.8,82.2,Term 1
+68,Student_68,10-A,History,71.2,73.7,82.2,Term 1
+69,Student_69,10-A,Math,71.4,73.9,74.5,Term 1
+69,Student_69,10-A,Science,57.6,60.5,74.5,Term 1
+69,Student_69,10-A,English,87.7,90.0,74.5,Term 1
+69,Student_69,10-A,Computer Science,54.0,54.9,74.5,Term 1
+69,Student_69,10-A,History,53.0,68.8,74.5,Term 1
+70,Student_70,10-A,Math,68.1,64.6,77.5,Term 1
+70,Student_70,10-A,Science,92.6,97.3,77.5,Term 1
+70,Student_70,10-A,English,67.0,67.8,77.5,Term 1
+70,Student_70,10-A,Computer Science,70.8,73.8,77.5,Term 1
+70,Student_70,10-A,History,78.1,83.5,77.5,Term 1
+71,Student_71,10-A,Math,58.2,58.7,86.5,Term 1
+71,Student_71,10-A,Science,64.5,64.7,86.5,Term 1
+71,Student_71,10-A,English,60.4,65.6,86.5,Term 1
+71,Student_71,10-A,Computer Science,61.3,65.6,86.5,Term 1
+71,Student_71,10-A,History,64.5,74.5,86.5,Term 1
+72,Student_72,10-A,Math,81.5,87.1,78.5,Term 1
+72,Student_72,10-A,Science,83.3,85.9,78.5,Term 1
+72,Student_72,10-A,English,85.3,91.2,78.5,Term 1
+72,Student_72,10-A,Computer Science,87.8,91.1,78.5,Term 1
+72,Student_72,10-A,History,75.4,76.2,78.5,Term 1
+73,Student_73,11-A,Math,66.2,70.5,79.3,Term 1
+73,Student_73,11-A,Science,77.9,68.4,79.3,Term 1
+73,Student_73,11-A,English,70.4,66.0,79.3,Term 1
+73,Student_73,11-A,Computer Science,69.5,66.2,79.3,Term 1
+73,Student_73,11-A,History,72.3,70.6,79.3,Term 1
+74,Student_74,10-B,Math,84.4,86.4,69.9,Term 1
+74,Student_74,10-B,Science,81.5,79.5,69.9,Term 1
+74,Student_74,10-B,English,80.1,81.0,69.9,Term 1
+74,Student_74,10-B,Computer Science,68.5,73.3,69.9,Term 1
+74,Student_74,10-B,History,79.2,79.8,69.9,Term 1
+75,Student_75,10-B,Math,80.6,87.5,79.9,Term 1
+75,Student_75,10-B,Science,100.0,97.7,79.9,Term 1
+75,Student_75,10-B,English,93.3,87.2,79.9,Term 1
+75,Student_75,10-B,Computer Science,94.9,100.0,79.9,Term 1
+75,Student_75,10-B,History,89.9,94.3,79.9,Term 1
+76,Student_76,11-B,Math,62.0,66.3,75.2,Term 1
+76,Student_76,11-B,Science,77.4,76.9,75.2,Term 1
+76,Student_76,11-B,English,87.0,81.6,75.2,Term 1
+76,Student_76,11-B,Computer Science,60.0,56.5,75.2,Term 1
+76,Student_76,11-B,History,71.8,73.1,75.2,Term 1
+77,Student_77,11-B,Math,85.9,84.5,92.0,Term 1
+77,Student_77,11-B,Science,87.1,95.7,92.0,Term 1
+77,Student_77,11-B,English,100.0,91.7,92.0,Term 1
+77,Student_77,11-B,Computer Science,79.8,77.3,92.0,Term 1
+77,Student_77,11-B,History,96.1,83.7,92.0,Term 1
+78,Student_78,11-A,Math,68.6,71.1,79.8,Term 1
+78,Student_78,11-A,Science,50.4,50.1,79.8,Term 1
+78,Student_78,11-A,English,61.6,57.9,79.8,Term 1
+78,Student_78,11-A,Computer Science,47.8,46.2,79.8,Term 1
+78,Student_78,11-A,History,52.7,52.6,79.8,Term 1
+79,Student_79,10-B,Math,81.0,80.8,66.0,Term 1
+79,Student_79,10-B,Science,77.6,71.8,66.0,Term 1
+79,Student_79,10-B,English,71.1,79.2,66.0,Term 1
+79,Student_79,10-B,Computer Science,88.3,92.0,66.0,Term 1
+79,Student_79,10-B,History,86.1,90.3,66.0,Term 1
+80,Student_80,10-A,Math,80.2,84.6,68.4,Term 1
+80,Student_80,10-A,Science,66.4,66.6,68.4,Term 1
+80,Student_80,10-A,English,69.9,59.7,68.4,Term 1
+80,Student_80,10-A,Computer Science,66.2,62.8,68.4,Term 1
+80,Student_80,10-A,History,60.2,58.8,68.4,Term 1
+81,Student_81,11-A,Math,79.3,79.9,72.5,Term 1
+81,Student_81,11-A,Science,90.1,97.0,72.5,Term 1
+81,Student_81,11-A,English,64.2,68.5,72.5,Term 1
+81,Student_81,11-A,Computer Science,86.6,89.4,72.5,Term 1
+81,Student_81,11-A,History,73.8,85.8,72.5,Term 1
+82,Student_82,11-A,Math,71.3,77.9,89.9,Term 1
+82,Student_82,11-A,Science,76.1,87.0,89.9,Term 1
+82,Student_82,11-A,English,69.9,70.9,89.9,Term 1
+82,Student_82,11-A,Computer Science,64.6,62.0,89.9,Term 1
+82,Student_82,11-A,History,77.8,83.5,89.9,Term 1
+83,Student_83,11-A,Math,51.4,66.9,87.3,Term 1
+83,Student_83,11-A,Science,54.0,50.2,87.3,Term 1
+83,Student_83,11-A,English,52.1,45.0,87.3,Term 1
+83,Student_83,11-A,Computer Science,59.2,57.1,87.3,Term 1
+83,Student_83,11-A,History,64.4,63.0,87.3,Term 1
+84,Student_84,10-A,Math,54.2,59.5,60.9,Term 1
+84,Student_84,10-A,Science,65.9,63.6,60.9,Term 1
+84,Student_84,10-A,English,61.1,60.9,60.9,Term 1
+84,Student_84,10-A,Computer Science,51.1,55.5,60.9,Term 1
+84,Student_84,10-A,History,57.7,49.8,60.9,Term 1
+85,Student_85,10-B,Math,61.6,61.0,59.9,Term 1
+85,Student_85,10-B,Science,57.7,54.1,59.9,Term 1
+85,Student_85,10-B,English,64.9,57.2,59.9,Term 1
+85,Student_85,10-B,Computer Science,40.6,47.8,59.9,Term 1
+85,Student_85,10-B,History,30.8,32.7,59.9,Term 1
+86,Student_86,10-B,Math,48.0,53.3,73.6,Term 1
+86,Student_86,10-B,Science,31.4,32.5,73.6,Term 1
+86,Student_86,10-B,English,40.0,41.6,73.6,Term 1
+86,Student_86,10-B,Computer Science,52.2,51.8,73.6,Term 1
+86,Student_86,10-B,History,55.7,49.5,73.6,Term 1
+87,Student_87,11-A,Math,82.4,79.6,100.0,Term 1
+87,Student_87,11-A,Science,97.1,95.6,100.0,Term 1
+87,Student_87,11-A,English,78.3,75.0,100.0,Term 1
+87,Student_87,11-A,Computer Science,100.0,97.1,100.0,Term 1
+87,Student_87,11-A,History,92.3,86.6,100.0,Term 1
+88,Student_88,11-B,Math,87.3,85.6,93.9,Term 1
+88,Student_88,11-B,Science,87.5,97.9,93.9,Term 1
+88,Student_88,11-B,English,93.2,95.3,93.9,Term 1
+88,Student_88,11-B,Computer Science,98.3,99.5,93.9,Term 1
+88,Student_88,11-B,History,88.0,87.0,93.9,Term 1
+89,Student_89,10-B,Math,57.0,52.5,81.8,Term 1
+89,Student_89,10-B,Science,48.4,56.5,81.8,Term 1
+89,Student_89,10-B,English,71.2,70.1,81.8,Term 1
+89,Student_89,10-B,Computer Science,56.0,58.0,81.8,Term 1
+89,Student_89,10-B,History,56.6,48.2,81.8,Term 1
+90,Student_90,11-A,Math,52.2,55.4,80.9,Term 1
+90,Student_90,11-A,Science,61.9,58.6,80.9,Term 1
+90,Student_90,11-A,English,68.3,67.4,80.9,Term 1
+90,Student_90,11-A,Computer Science,64.1,59.5,80.9,Term 1
+90,Student_90,11-A,History,59.4,69.5,80.9,Term 1
+91,Student_91,10-A,Math,69.3,70.7,82.3,Term 1
+91,Student_91,10-A,Science,77.5,78.2,82.3,Term 1
+91,Student_91,10-A,English,76.6,81.6,82.3,Term 1
+91,Student_91,10-A,Computer Science,57.7,62.5,82.3,Term 1
+91,Student_91,10-A,History,75.3,69.7,82.3,Term 1
+92,Student_92,11-A,Math,72.3,74.4,83.1,Term 1
+92,Student_92,11-A,Science,82.6,84.9,83.1,Term 1
+92,Student_92,11-A,English,67.7,72.6,83.1,Term 1
+92,Student_92,11-A,Computer Science,79.2,73.1,83.1,Term 1
+92,Student_92,11-A,History,74.5,78.0,83.1,Term 1
+93,Student_93,10-A,Math,67.6,63.1,78.9,Term 1
+93,Student_93,10-A,Science,68.6,74.4,78.9,Term 1
+93,Student_93,10-A,English,90.0,98.0,78.9,Term 1
+93,Student_93,10-A,Computer Science,63.2,68.5,78.9,Term 1
+93,Student_93,10-A,History,97.0,100.0,78.9,Term 1
+94,Student_94,11-B,Math,54.2,50.7,69.3,Term 1
+94,Student_94,11-B,Science,61.6,69.3,69.3,Term 1
+94,Student_94,11-B,English,34.9,31.5,69.3,Term 1
+94,Student_94,11-B,Computer Science,53.4,59.0,69.3,Term 1
+94,Student_94,11-B,History,49.2,49.1,69.3,Term 1
+95,Student_95,10-B,Math,30.5,27.8,75.8,Term 1
+95,Student_95,10-B,Science,62.8,64.4,75.8,Term 1
+95,Student_95,10-B,English,51.2,60.3,75.8,Term 1
+95,Student_95,10-B,Computer Science,47.6,54.0,75.8,Term 1
+95,Student_95,10-B,History,50.8,52.7,75.8,Term 1
+96,Student_96,11-A,Math,46.6,46.1,74.5,Term 1
+96,Student_96,11-A,Science,52.2,46.7,74.5,Term 1
+96,Student_96,11-A,English,61.6,68.5,74.5,Term 1
+96,Student_96,11-A,Computer Science,67.5,59.6,74.5,Term 1
+96,Student_96,11-A,History,52.2,56.9,74.5,Term 1
+97,Student_97,11-B,Math,68.8,71.4,93.5,Term 1
+97,Student_97,11-B,Science,80.7,77.4,93.5,Term 1
+97,Student_97,11-B,English,66.5,65.8,93.5,Term 1
+97,Student_97,11-B,Computer Science,69.4,75.2,93.5,Term 1
+97,Student_97,11-B,History,65.1,65.4,93.5,Term 1
+98,Student_98,10-A,Math,83.4,85.4,88.2,Term 1
+98,Student_98,10-A,Science,89.7,83.2,88.2,Term 1
+98,Student_98,10-A,English,94.9,93.4,88.2,Term 1
+98,Student_98,10-A,Computer Science,83.5,87.3,88.2,Term 1
+98,Student_98,10-A,History,91.7,88.2,88.2,Term 1
+99,Student_99,10-B,Math,87.6,90.5,87.1,Term 1
+99,Student_99,10-B,Science,74.8,77.0,87.1,Term 1
+99,Student_99,10-B,English,70.2,69.0,87.1,Term 1
+99,Student_99,10-B,Computer Science,83.4,81.6,87.1,Term 1
+99,Student_99,10-B,History,99.1,89.7,87.1,Term 1
+100,Student_100,10-B,Math,78.0,89.1,78.7,Term 1
+100,Student_100,10-B,Science,65.9,59.0,78.7,Term 1
+100,Student_100,10-B,English,69.6,82.5,78.7,Term 1
+100,Student_100,10-B,Computer Science,63.9,72.1,78.7,Term 1
+100,Student_100,10-B,History,83.8,81.0,78.7,Term 1
+101,Student_101,10-A,Math,82.1,80.8,93.4,Term 1
+101,Student_101,10-A,Science,70.7,75.0,93.4,Term 1
+101,Student_101,10-A,English,85.7,94.3,93.4,Term 1
+101,Student_101,10-A,Computer Science,63.2,56.9,93.4,Term 1
+101,Student_101,10-A,History,86.0,78.2,93.4,Term 1
+102,Student_102,10-A,Math,55.6,59.1,77.6,Term 1
+102,Student_102,10-A,Science,68.8,69.3,77.6,Term 1
+102,Student_102,10-A,English,64.2,74.8,77.6,Term 1
+102,Student_102,10-A,Computer Science,51.2,45.0,77.6,Term 1
+102,Student_102,10-A,History,66.1,75.8,77.6,Term 1
+103,Student_103,10-B,Math,38.0,38.8,66.7,Term 1
+103,Student_103,10-B,Science,45.5,47.4,66.7,Term 1
+103,Student_103,10-B,English,39.2,41.8,66.7,Term 1
+103,Student_103,10-B,Computer Science,32.1,23.0,66.7,Term 1
+103,Student_103,10-B,History,25.9,23.4,66.7,Term 1
+104,Student_104,11-A,Math,65.5,66.2,72.9,Term 1
+104,Student_104,11-A,Science,74.4,76.3,72.9,Term 1
+104,Student_104,11-A,English,57.4,55.8,72.9,Term 1
+104,Student_104,11-A,Computer Science,56.9,56.1,72.9,Term 1
+104,Student_104,11-A,History,61.5,66.3,72.9,Term 1
+105,Student_105,10-B,Math,56.5,48.8,74.9,Term 1
+105,Student_105,10-B,Science,56.0,52.4,74.9,Term 1
+105,Student_105,10-B,English,76.2,76.4,74.9,Term 1
+105,Student_105,10-B,Computer Science,67.3,66.8,74.9,Term 1
+105,Student_105,10-B,History,68.7,75.7,74.9,Term 1
+106,Student_106,11-B,Math,,68.2,83.3,Term 1
+106,Student_106,11-B,Science,70.4,73.4,83.3,Term 1
+106,Student_106,11-B,English,61.8,60.6,83.3,Term 1
+106,Student_106,11-B,Computer Science,56.4,54.6,83.3,Term 1
+106,Student_106,11-B,History,57.6,64.1,83.3,Term 1
+107,Student_107,11-B,Math,73.3,86.5,83.8,Term 1
+107,Student_107,11-B,Science,86.4,78.4,83.8,Term 1
+107,Student_107,11-B,English,75.0,79.6,83.8,Term 1
+107,Student_107,11-B,Computer Science,72.7,74.5,83.8,Term 1
+107,Student_107,11-B,History,86.7,69.8,83.8,Term 1
+108,Student_108,11-A,Math,70.9,73.4,85.5,Term 1
+108,Student_108,11-A,Science,72.0,62.1,85.5,Term 1
+108,Student_108,11-A,English,64.0,63.3,85.5,Term 1
+108,Student_108,11-A,Computer Science,61.8,64.8,85.5,Term 1
+108,Student_108,11-A,History,83.8,89.8,85.5,Term 1
+109,Student_109,11-A,Math,76.8,73.8,64.0,Term 1
+109,Student_109,11-A,Science,94.4,93.9,64.0,Term 1
+109,Student_109,11-A,English,69.4,73.8,64.0,Term 1
+109,Student_109,11-A,Computer Science,71.5,70.2,64.0,Term 1
+109,Student_109,11-A,History,75.2,72.4,64.0,Term 1
+110,Student_110,11-B,Math,56.8,61.4,72.8,Term 1
+110,Student_110,11-B,Science,73.1,84.5,72.8,Term 1
+110,Student_110,11-B,English,60.8,59.7,72.8,Term 1
+110,Student_110,11-B,Computer Science,68.1,73.0,72.8,Term 1
+110,Student_110,11-B,History,65.0,59.2,72.8,Term 1
+111,Student_111,11-B,Math,56.7,56.2,74.5,Term 1
+111,Student_111,11-B,Science,48.8,46.9,74.5,Term 1
+111,Student_111,11-B,English,64.3,62.4,74.5,Term 1
+111,Student_111,11-B,Computer Science,67.4,71.3,74.5,Term 1
+111,Student_111,11-B,History,57.0,51.1,74.5,Term 1
+112,Student_112,10-A,Math,71.6,66.8,85.7,Term 1
+112,Student_112,10-A,Science,80.2,79.5,85.7,Term 1
+112,Student_112,10-A,English,70.5,65.8,85.7,Term 1
+112,Student_112,10-A,Computer Science,67.1,62.7,85.7,Term 1
+112,Student_112,10-A,History,69.3,77.9,85.7,Term 1
+113,Student_113,10-A,Math,87.1,86.5,86.9,Term 1
+113,Student_113,10-A,Science,86.9,87.7,86.9,Term 1
+113,Student_113,10-A,English,85.8,84.9,86.9,Term 1
+113,Student_113,10-A,Computer Science,89.6,86.1,86.9,Term 1
+113,Student_113,10-A,History,83.0,89.6,86.9,Term 1
+114,Student_114,11-B,Math,69.5,70.4,89.0,Term 1
+114,Student_114,11-B,Science,65.1,65.5,89.0,Term 1
+114,Student_114,11-B,English,75.4,84.0,89.0,Term 1
+114,Student_114,11-B,Computer Science,72.8,73.3,89.0,Term 1
+114,Student_114,11-B,History,76.6,74.3,89.0,Term 1
+115,Student_115,10-A,Math,68.7,66.0,80.5,Term 1
+115,Student_115,10-A,Science,62.4,51.1,80.5,Term 1
+115,Student_115,10-A,English,60.0,51.1,80.5,Term 1
+115,Student_115,10-A,Computer Science,78.6,79.6,80.5,Term 1
+115,Student_115,10-A,History,67.6,64.0,80.5,Term 1
+116,Student_116,11-A,Math,70.0,77.5,76.0,Term 1
+116,Student_116,11-A,Science,78.8,77.5,76.0,Term 1
+116,Student_116,11-A,English,92.0,94.8,76.0,Term 1
+116,Student_116,11-A,Computer Science,85.0,95.8,76.0,Term 1
+116,Student_116,11-A,History,76.2,80.8,76.0,Term 1
+117,Student_117,11-B,Math,68.3,72.5,69.7,Term 1
+117,Student_117,11-B,Science,59.4,61.2,69.7,Term 1
+117,Student_117,11-B,English,61.4,62.4,69.7,Term 1
+117,Student_117,11-B,Computer Science,74.9,64.3,69.7,Term 1
+117,Student_117,11-B,History,59.1,57.3,69.7,Term 1
+118,Student_118,11-B,Math,65.1,64.3,74.9,Term 1
+118,Student_118,11-B,Science,52.7,57.3,74.9,Term 1
+118,Student_118,11-B,English,65.9,67.2,74.9,Term 1
+118,Student_118,11-B,Computer Science,70.1,66.1,74.9,Term 1
+118,Student_118,11-B,History,73.1,72.4,74.9,Term 1
+119,Student_119,11-B,Math,53.0,51.1,77.7,Term 1
+119,Student_119,11-B,Science,47.5,52.0,77.7,Term 1
+119,Student_119,11-B,English,68.0,69.5,77.7,Term 1
+119,Student_119,11-B,Computer Science,56.7,53.3,77.7,Term 1
+119,Student_119,11-B,History,44.6,44.4,77.7,Term 1
+120,Student_120,11-B,Math,78.4,91.4,98.1,Term 1
+120,Student_120,11-B,Science,81.0,72.1,98.1,Term 1
+120,Student_120,11-B,English,82.5,84.4,98.1,Term 1
+120,Student_120,11-B,Computer Science,86.7,90.1,98.1,Term 1
+120,Student_120,11-B,History,75.3,69.2,98.1,Term 1
+121,Student_121,11-B,Math,75.8,78.8,89.8,Term 1
+121,Student_121,11-B,Science,80.6,79.6,89.8,Term 1
+121,Student_121,11-B,English,68.3,73.7,89.8,Term 1
+121,Student_121,11-B,Computer Science,84.7,87.6,89.8,Term 1
+121,Student_121,11-B,History,,95.7,89.8,Term 1
+122,Student_122,11-B,Math,64.1,58.5,95.5,Term 1
+122,Student_122,11-B,Science,72.0,67.9,95.5,Term 1
+122,Student_122,11-B,English,69.1,58.7,95.5,Term 1
+122,Student_122,11-B,Computer Science,80.4,82.1,95.5,Term 1
+122,Student_122,11-B,History,62.1,69.4,95.5,Term 1
+123,Student_123,10-A,Math,70.9,69.6,66.7,Term 1
+123,Student_123,10-A,Science,77.3,77.8,66.7,Term 1
+123,Student_123,10-A,English,61.3,59.7,66.7,Term 1
+123,Student_123,10-A,Computer Science,61.1,61.6,66.7,Term 1
+123,Student_123,10-A,History,83.1,81.4,66.7,Term 1
+124,Student_124,11-A,Math,72.4,72.4,77.3,Term 1
+124,Student_124,11-A,Science,77.6,75.3,77.3,Term 1
+124,Student_124,11-A,English,84.5,89.3,77.3,Term 1
+124,Student_124,11-A,Computer Science,79.6,87.0,77.3,Term 1
+124,Student_124,11-A,History,69.8,68.8,77.3,Term 1
+125,Student_125,11-A,Math,55.5,54.7,84.7,Term 1
+125,Student_125,11-A,Science,65.1,68.6,84.7,Term 1
+125,Student_125,11-A,English,52.9,58.2,84.7,Term 1
+125,Student_125,11-A,Computer Science,63.8,58.4,84.7,Term 1
+125,Student_125,11-A,History,49.5,49.5,84.7,Term 1
+126,Student_126,11-A,Math,93.5,83.8,81.1,Term 1
+126,Student_126,11-A,Science,73.9,75.6,81.1,Term 1
+126,Student_126,11-A,English,72.6,66.8,81.1,Term 1
+126,Student_126,11-A,Computer Science,79.7,83.6,81.1,Term 1
+126,Student_126,11-A,History,68.8,69.6,81.1,Term 1
+127,Student_127,10-A,Math,49.5,35.5,64.9,Term 1
+127,Student_127,10-A,Science,66.3,65.8,64.9,Term 1
+127,Student_127,10-A,English,68.0,75.1,64.9,Term 1
+127,Student_127,10-A,Computer Science,61.5,62.3,64.9,Term 1
+127,Student_127,10-A,History,57.0,55.3,64.9,Term 1
+128,Student_128,10-A,Math,80.6,79.6,95.0,Term 1
+128,Student_128,10-A,Science,74.4,70.3,95.0,Term 1
+128,Student_128,10-A,English,79.6,81.5,95.0,Term 1
+128,Student_128,10-A,Computer Science,88.8,84.7,95.0,Term 1
+128,Student_128,10-A,History,93.4,92.0,95.0,Term 1
+129,Student_129,11-B,Math,73.0,70.5,78.9,Term 1
+129,Student_129,11-B,Science,56.3,60.3,78.9,Term 1
+129,Student_129,11-B,English,80.5,76.9,78.9,Term 1
+129,Student_129,11-B,Computer Science,70.7,69.5,78.9,Term 1
+129,Student_129,11-B,History,74.7,83.2,78.9,Term 1
+130,Student_130,11-B,Math,78.1,75.1,83.5,Term 1
+130,Student_130,11-B,Science,86.0,81.4,83.5,Term 1
+130,Student_130,11-B,English,70.1,72.9,83.5,Term 1
+130,Student_130,11-B,Computer Science,68.3,80.4,83.5,Term 1
+130,Student_130,11-B,History,79.6,81.3,83.5,Term 1
+131,Student_131,10-A,Math,66.9,64.0,94.1,Term 1
+131,Student_131,10-A,Science,67.8,68.0,94.1,Term 1
+131,Student_131,10-A,English,60.9,53.9,94.1,Term 1
+131,Student_131,10-A,Computer Science,76.3,77.4,94.1,Term 1
+131,Student_131,10-A,History,82.2,86.9,94.1,Term 1
+132,Student_132,10-B,Math,55.7,60.2,46.9,Term 1
+132,Student_132,10-B,Science,33.3,28.2,46.9,Term 1
+132,Student_132,10-B,English,57.1,67.4,46.9,Term 1
+132,Student_132,10-B,Computer Science,52.3,48.7,46.9,Term 1
+132,Student_132,10-B,History,50.7,57.6,46.9,Term 1
+133,Student_133,11-B,Math,78.8,76.9,94.5,Term 1
+133,Student_133,11-B,Science,84.7,86.1,94.5,Term 1
+133,Student_133,11-B,English,74.9,70.7,94.5,Term 1
+133,Student_133,11-B,Computer Science,68.0,64.6,94.5,Term 1
+133,Student_133,11-B,History,72.7,75.9,94.5,Term 1
+134,Student_134,11-B,Math,68.8,73.2,72.4,Term 1
+134,Student_134,11-B,Science,60.3,60.3,72.4,Term 1
+134,Student_134,11-B,English,76.4,79.0,72.4,Term 1
+134,Student_134,11-B,Computer Science,,75.8,72.4,Term 1
+134,Student_134,11-B,History,53.5,54.5,72.4,Term 1
+135,Student_135,11-B,Math,69.6,62.7,86.4,Term 1
+135,Student_135,11-B,Science,39.2,44.5,86.4,Term 1
+135,Student_135,11-B,English,51.4,52.5,86.4,Term 1
+135,Student_135,11-B,Computer Science,48.7,55.2,86.4,Term 1
+135,Student_135,11-B,History,81.6,82.5,86.4,Term 1
+136,Student_136,11-A,Math,75.2,69.8,80.8,Term 1
+136,Student_136,11-A,Science,58.9,65.9,80.8,Term 1
+136,Student_136,11-A,English,58.0,60.3,80.8,Term 1
+136,Student_136,11-A,Computer Science,50.2,52.3,80.8,Term 1
+136,Student_136,11-A,History,57.2,62.1,80.8,Term 1
+137,Student_137,11-A,Math,69.7,72.5,73.7,Term 1
+137,Student_137,11-A,Science,76.1,75.7,73.7,Term 1
+137,Student_137,11-A,English,63.7,58.6,73.7,Term 1
+137,Student_137,11-A,Computer Science,75.9,79.6,73.7,Term 1
+137,Student_137,11-A,History,64.9,60.7,73.7,Term 1
+138,Student_138,10-B,Math,69.6,65.4,88.1,Term 1
+138,Student_138,10-B,Science,60.7,58.7,88.1,Term 1
+138,Student_138,10-B,English,59.9,49.8,88.1,Term 1
+138,Student_138,10-B,Computer Science,71.3,77.6,88.1,Term 1
+138,Student_138,10-B,History,53.1,59.3,88.1,Term 1
+139,Student_139,10-A,Math,72.0,73.5,85.4,Term 1
+139,Student_139,10-A,Science,68.6,71.1,85.4,Term 1
+139,Student_139,10-A,English,82.9,81.0,85.4,Term 1
+139,Student_139,10-A,Computer Science,71.2,65.1,85.4,Term 1
+139,Student_139,10-A,History,87.6,85.0,85.4,Term 1
+140,Student_140,11-B,Math,80.2,85.8,86.2,Term 1
+140,Student_140,11-B,Science,78.4,77.2,86.2,Term 1
+140,Student_140,11-B,English,80.5,90.0,86.2,Term 1
+140,Student_140,11-B,Computer Science,74.1,69.2,86.2,Term 1
+140,Student_140,11-B,History,84.0,83.4,86.2,Term 1
+141,Student_141,11-B,Math,64.7,71.8,69.0,Term 1
+141,Student_141,11-B,Science,65.1,63.6,69.0,Term 1
+141,Student_141,11-B,English,68.6,65.1,69.0,Term 1
+141,Student_141,11-B,Computer Science,72.2,74.7,69.0,Term 1
+141,Student_141,11-B,History,65.8,66.6,69.0,Term 1
+142,Student_142,10-A,Math,85.6,83.7,77.9,Term 1
+142,Student_142,10-A,Science,83.1,79.8,77.9,Term 1
+142,Student_142,10-A,English,73.1,73.5,77.9,Term 1
+142,Student_142,10-A,Computer Science,65.3,63.8,77.9,Term 1
+142,Student_142,10-A,History,67.5,71.4,77.9,Term 1
+143,Student_143,11-A,Math,77.7,81.6,97.6,Term 1
+143,Student_143,11-A,Science,85.0,96.3,97.6,Term 1
+143,Student_143,11-A,English,76.5,80.4,97.6,Term 1
+143,Student_143,11-A,Computer Science,67.5,65.0,97.6,Term 1
+143,Student_143,11-A,History,83.3,90.3,97.6,Term 1
+144,Student_144,10-A,Math,66.5,69.0,79.0,Term 1
+144,Student_144,10-A,Science,60.2,65.3,79.0,Term 1
+144,Student_144,10-A,English,37.1,40.5,79.0,Term 1
+144,Student_144,10-A,Computer Science,53.5,44.3,79.0,Term 1
+144,Student_144,10-A,History,62.8,69.7,79.0,Term 1
+145,Student_145,10-B,Math,64.5,67.6,75.2,Term 1
+145,Student_145,10-B,Science,69.7,75.7,75.2,Term 1
+145,Student_145,10-B,English,58.6,60.5,75.2,Term 1
+145,Student_145,10-B,Computer Science,70.9,67.5,75.2,Term 1
+145,Student_145,10-B,History,63.4,54.7,75.2,Term 1
+146,Student_146,10-A,Math,98.0,97.1,89.3,Term 1
+146,Student_146,10-A,Science,95.4,84.3,89.3,Term 1
+146,Student_146,10-A,English,97.1,86.8,89.3,Term 1
+146,Student_146,10-A,Computer Science,100.0,93.8,89.3,Term 1
+146,Student_146,10-A,History,91.7,88.4,89.3,Term 1
+147,Student_147,10-A,Math,80.8,84.7,85.4,Term 1
+147,Student_147,10-A,Science,65.6,58.4,85.4,Term 1
+147,Student_147,10-A,English,80.8,74.1,85.4,Term 1
+147,Student_147,10-A,Computer Science,80.1,84.3,85.4,Term 1
+147,Student_147,10-A,History,85.8,92.4,85.4,Term 1
+148,Student_148,11-A,Math,98.7,98.4,84.1,Term 1
+148,Student_148,11-A,Science,77.9,70.3,84.1,Term 1
+148,Student_148,11-A,English,69.1,61.2,84.1,Term 1
+148,Student_148,11-A,Computer Science,85.7,88.2,84.1,Term 1
+148,Student_148,11-A,History,70.9,75.4,84.1,Term 1
+149,Student_149,10-A,Math,76.2,79.1,86.7,Term 1
+149,Student_149,10-A,Science,87.9,90.8,86.7,Term 1
+149,Student_149,10-A,English,73.9,75.2,86.7,Term 1
+149,Student_149,10-A,Computer Science,88.3,99.3,86.7,Term 1
+149,Student_149,10-A,History,77.6,81.9,86.7,Term 1
+150,Student_150,11-A,Math,86.0,91.8,80.2,Term 1
+150,Student_150,11-A,Science,85.6,76.9,80.2,Term 1
+150,Student_150,11-A,English,77.8,81.6,80.2,Term 1
+150,Student_150,11-A,Computer Science,79.2,82.4,80.2,Term 1
+150,Student_150,11-A,History,76.6,72.9,80.2,Term 1
+151,Student_151,11-B,Math,58.8,66.6,91.2,Term 1
+151,Student_151,11-B,Science,76.9,73.1,91.2,Term 1
+151,Student_151,11-B,English,77.0,69.6,91.2,Term 1
+151,Student_151,11-B,Computer Science,86.8,85.1,91.2,Term 1
+151,Student_151,11-B,History,72.5,71.6,91.2,Term 1
+152,Student_152,10-A,Math,92.7,91.4,76.9,Term 1
+152,Student_152,10-A,Science,83.9,85.2,76.9,Term 1
+152,Student_152,10-A,English,80.5,84.5,76.9,Term 1
+152,Student_152,10-A,Computer Science,87.9,79.1,76.9,Term 1
+152,Student_152,10-A,History,92.0,83.7,76.9,Term 1
+153,Student_153,11-B,Math,63.5,63.7,58.2,Term 1
+153,Student_153,11-B,Science,70.4,71.1,58.2,Term 1
+153,Student_153,11-B,English,75.5,64.9,58.2,Term 1
+153,Student_153,11-B,Computer Science,83.8,81.3,58.2,Term 1
+153,Student_153,11-B,History,66.7,67.8,58.2,Term 1
+154,Student_154,11-B,Math,66.6,64.3,86.9,Term 1
+154,Student_154,11-B,Science,51.1,45.4,86.9,Term 1
+154,Student_154,11-B,English,51.5,49.1,86.9,Term 1
+154,Student_154,11-B,Computer Science,50.7,52.7,86.9,Term 1
+154,Student_154,11-B,History,42.7,40.9,86.9,Term 1
+155,Student_155,10-B,Math,50.1,49.9,72.5,Term 1
+155,Student_155,10-B,Science,55.5,60.9,72.5,Term 1
+155,Student_155,10-B,English,55.0,43.6,72.5,Term 1
+155,Student_155,10-B,Computer Science,59.8,59.8,72.5,Term 1
+155,Student_155,10-B,History,51.9,52.4,72.5,Term 1
+156,Student_156,11-A,Math,56.8,51.1,84.1,Term 1
+156,Student_156,11-A,Science,59.8,60.5,84.1,Term 1
+156,Student_156,11-A,English,83.2,94.3,84.1,Term 1
+156,Student_156,11-A,Computer Science,74.4,76.9,84.1,Term 1
+156,Student_156,11-A,History,54.9,52.2,84.1,Term 1
+157,Student_157,11-B,Math,76.3,76.7,82.5,Term 1
+157,Student_157,11-B,Science,65.1,62.6,82.5,Term 1
+157,Student_157,11-B,English,50.1,50.9,82.5,Term 1
+157,Student_157,11-B,Computer Science,62.6,60.9,82.5,Term 1
+157,Student_157,11-B,History,65.1,61.8,82.5,Term 1
+158,Student_158,11-A,Math,90.7,96.3,90.0,Term 1
+158,Student_158,11-A,Science,71.4,65.0,90.0,Term 1
+158,Student_158,11-A,English,74.8,71.9,90.0,Term 1
+158,Student_158,11-A,Computer Science,62.8,64.0,90.0,Term 1
+158,Student_158,11-A,History,77.1,86.0,90.0,Term 1
+159,Student_159,11-B,Math,58.7,68.6,78.3,Term 1
+159,Student_159,11-B,Science,61.8,65.0,78.3,Term 1
+159,Student_159,11-B,English,63.3,61.6,78.3,Term 1
+159,Student_159,11-B,Computer Science,46.2,45.8,78.3,Term 1
+159,Student_159,11-B,History,87.6,81.4,78.3,Term 1
+160,Student_160,10-B,Math,47.5,63.2,91.6,Term 1
+160,Student_160,10-B,Science,73.0,74.2,91.6,Term 1
+160,Student_160,10-B,English,64.2,65.6,91.6,Term 1
+160,Student_160,10-B,Computer Science,68.8,72.0,91.6,Term 1
+160,Student_160,10-B,History,69.0,69.5,91.6,Term 1
+161,Student_161,11-B,Math,47.2,42.9,68.4,Term 1
+161,Student_161,11-B,Science,61.8,57.4,68.4,Term 1
+161,Student_161,11-B,English,73.9,76.2,68.4,Term 1
+161,Student_161,11-B,Computer Science,64.7,67.1,68.4,Term 1
+161,Student_161,11-B,History,65.7,61.4,68.4,Term 1
+162,Student_162,10-B,Math,68.7,72.3,86.6,Term 1
+162,Student_162,10-B,Science,67.9,65.0,86.6,Term 1
+162,Student_162,10-B,English,70.1,76.1,86.6,Term 1
+162,Student_162,10-B,Computer Science,69.2,71.5,86.6,Term 1
+162,Student_162,10-B,History,58.4,59.5,86.6,Term 1
+163,Student_163,10-A,Math,63.2,53.9,86.3,Term 1
+163,Student_163,10-A,Science,68.2,77.6,86.3,Term 1
+163,Student_163,10-A,English,53.7,55.4,86.3,Term 1
+163,Student_163,10-A,Computer Science,55.6,58.8,86.3,Term 1
+163,Student_163,10-A,History,50.1,49.7,86.3,Term 1
+164,Student_164,10-B,Math,42.5,37.8,66.6,Term 1
+164,Student_164,10-B,Science,55.3,54.4,66.6,Term 1
+164,Student_164,10-B,English,46.6,36.6,66.6,Term 1
+164,Student_164,10-B,Computer Science,53.8,47.6,66.6,Term 1
+164,Student_164,10-B,History,49.2,50.6,66.6,Term 1
+165,Student_165,10-A,Math,92.6,88.4,80.5,Term 1
+165,Student_165,10-A,Science,86.8,92.2,80.5,Term 1
+165,Student_165,10-A,English,89.6,96.1,80.5,Term 1
+165,Student_165,10-A,Computer Science,91.3,100.0,80.5,Term 1
+165,Student_165,10-A,History,75.3,74.3,80.5,Term 1
+166,Student_166,10-A,Math,65.8,66.1,94.5,Term 1
+166,Student_166,10-A,Science,69.1,73.6,94.5,Term 1
+166,Student_166,10-A,English,60.4,60.2,94.5,Term 1
+166,Student_166,10-A,Computer Science,77.7,73.0,94.5,Term 1
+166,Student_166,10-A,History,70.0,70.1,94.5,Term 1
+167,Student_167,11-B,Math,73.7,85.9,85.3,Term 1
+167,Student_167,11-B,Science,85.2,84.4,85.3,Term 1
+167,Student_167,11-B,English,80.1,80.8,85.3,Term 1
+167,Student_167,11-B,Computer Science,90.0,90.9,85.3,Term 1
+167,Student_167,11-B,History,88.3,89.0,85.3,Term 1
+168,Student_168,11-A,Math,83.6,83.1,81.7,Term 1
+168,Student_168,11-A,Science,82.6,79.7,81.7,Term 1
+168,Student_168,11-A,English,61.0,60.3,81.7,Term 1
+168,Student_168,11-A,Computer Science,91.8,96.5,81.7,Term 1
+168,Student_168,11-A,History,88.2,94.4,81.7,Term 1
+169,Student_169,10-A,Math,64.3,65.1,73.7,Term 1
+169,Student_169,10-A,Science,59.7,51.0,73.7,Term 1
+169,Student_169,10-A,English,61.1,56.3,73.7,Term 1
+169,Student_169,10-A,Computer Science,69.0,67.5,73.7,Term 1
+169,Student_169,10-A,History,53.2,52.9,73.7,Term 1
+170,Student_170,11-B,Math,60.1,58.5,60.8,Term 1
+170,Student_170,11-B,Science,47.1,49.5,60.8,Term 1
+170,Student_170,11-B,English,47.3,57.8,60.8,Term 1
+170,Student_170,11-B,Computer Science,48.1,49.9,60.8,Term 1
+170,Student_170,11-B,History,58.0,66.0,60.8,Term 1
+171,Student_171,10-B,Math,81.2,78.2,80.8,Term 1
+171,Student_171,10-B,Science,75.4,85.3,80.8,Term 1
+171,Student_171,10-B,English,71.7,72.5,80.8,Term 1
+171,Student_171,10-B,Computer Science,79.1,77.5,80.8,Term 1
+171,Student_171,10-B,History,82.3,85.3,80.8,Term 1
+172,Student_172,10-A,Math,76.7,71.7,77.5,Term 1
+172,Student_172,10-A,Science,58.0,57.1,77.5,Term 1
+172,Student_172,10-A,English,97.8,100.0,77.5,Term 1
+172,Student_172,10-A,Computer Science,78.4,77.1,77.5,Term 1
+172,Student_172,10-A,History,78.7,81.4,77.5,Term 1
+173,Student_173,10-B,Math,62.0,58.5,94.7,Term 1
+173,Student_173,10-B,Science,62.9,63.5,94.7,Term 1
+173,Student_173,10-B,English,56.8,50.0,94.7,Term 1
+173,Student_173,10-B,Computer Science,66.9,60.4,94.7,Term 1
+173,Student_173,10-B,History,59.3,52.9,94.7,Term 1
+174,Student_174,11-A,Math,51.2,44.4,74.8,Term 1
+174,Student_174,11-A,Science,48.6,52.0,74.8,Term 1
+174,Student_174,11-A,English,25.1,20.4,74.8,Term 1
+174,Student_174,11-A,Computer Science,40.1,39.2,74.8,Term 1
+174,Student_174,11-A,History,37.3,33.3,74.8,Term 1
+175,Student_175,11-B,Math,67.9,76.7,77.0,Term 1
+175,Student_175,11-B,Science,78.1,80.2,77.0,Term 1
+175,Student_175,11-B,English,67.8,77.7,77.0,Term 1
+175,Student_175,11-B,Computer Science,55.7,58.9,77.0,Term 1
+175,Student_175,11-B,History,67.2,74.5,77.0,Term 1
+176,Student_176,10-A,Math,78.0,79.2,90.2,Term 1
+176,Student_176,10-A,Science,90.9,96.6,90.2,Term 1
+176,Student_176,10-A,English,99.6,94.5,90.2,Term 1
+176,Student_176,10-A,Computer Science,80.4,74.1,90.2,Term 1
+176,Student_176,10-A,History,85.0,87.4,90.2,Term 1
+177,Student_177,11-B,Math,70.2,75.7,78.1,Term 1
+177,Student_177,11-B,Science,61.2,65.1,78.1,Term 1
+177,Student_177,11-B,English,47.7,44.1,78.1,Term 1
+177,Student_177,11-B,Computer Science,55.7,61.9,78.1,Term 1
+177,Student_177,11-B,History,66.5,67.4,78.1,Term 1
+178,Student_178,10-B,Math,90.1,89.7,68.9,Term 1
+178,Student_178,10-B,Science,93.0,86.8,68.9,Term 1
+178,Student_178,10-B,English,98.2,100.0,68.9,Term 1
+178,Student_178,10-B,Computer Science,95.0,96.6,68.9,Term 1
+178,Student_178,10-B,History,91.2,83.1,68.9,Term 1
+179,Student_179,11-A,Math,67.1,70.9,72.5,Term 1
+179,Student_179,11-A,Science,73.7,68.7,72.5,Term 1
+179,Student_179,11-A,English,67.0,66.4,72.5,Term 1
+179,Student_179,11-A,Computer Science,62.1,64.1,72.5,Term 1
+179,Student_179,11-A,History,66.1,68.7,72.5,Term 1
+180,Student_180,11-B,Math,69.4,71.8,69.7,Term 1
+180,Student_180,11-B,Science,89.0,90.7,69.7,Term 1
+180,Student_180,11-B,English,74.6,74.6,69.7,Term 1
+180,Student_180,11-B,Computer Science,67.1,70.1,69.7,Term 1
+180,Student_180,11-B,History,84.1,81.9,69.7,Term 1
+181,Student_181,11-B,Math,59.1,51.8,85.4,Term 1
+181,Student_181,11-B,Science,91.5,84.2,85.4,Term 1
+181,Student_181,11-B,English,81.6,80.0,85.4,Term 1
+181,Student_181,11-B,Computer Science,62.8,59.5,85.4,Term 1
+181,Student_181,11-B,History,69.8,62.6,85.4,Term 1
+182,Student_182,10-A,Math,83.8,77.5,65.7,Term 1
+182,Student_182,10-A,Science,67.0,64.1,65.7,Term 1
+182,Student_182,10-A,English,60.5,60.7,65.7,Term 1
+182,Student_182,10-A,Computer Science,74.4,73.5,65.7,Term 1
+182,Student_182,10-A,History,60.4,70.3,65.7,Term 1
+183,Student_183,11-A,Math,,45.4,65.8,Term 1
+183,Student_183,11-A,Science,53.0,52.3,65.8,Term 1
+183,Student_183,11-A,English,43.5,49.0,65.8,Term 1
+183,Student_183,11-A,Computer Science,51.3,54.0,65.8,Term 1
+183,Student_183,11-A,History,46.9,51.8,65.8,Term 1
+184,Student_184,10-A,Math,61.9,59.8,79.1,Term 1
+184,Student_184,10-A,Science,34.0,35.0,79.1,Term 1
+184,Student_184,10-A,English,58.3,60.4,79.1,Term 1
+184,Student_184,10-A,Computer Science,64.7,59.4,79.1,Term 1
+184,Student_184,10-A,History,60.3,66.2,79.1,Term 1
+185,Student_185,11-A,Math,33.9,37.2,81.9,Term 1
+185,Student_185,11-A,Science,48.5,60.7,81.9,Term 1
+185,Student_185,11-A,English,30.0,30.7,81.9,Term 1
+185,Student_185,11-A,Computer Science,46.1,41.9,81.9,Term 1
+185,Student_185,11-A,History,30.5,27.6,81.9,Term 1
+186,Student_186,10-A,Math,65.7,69.8,68.8,Term 1
+186,Student_186,10-A,Science,53.9,59.6,68.8,Term 1
+186,Student_186,10-A,English,47.5,41.5,68.8,Term 1
+186,Student_186,10-A,Computer Science,62.9,65.8,68.8,Term 1
+186,Student_186,10-A,History,52.3,46.6,68.8,Term 1
+187,Student_187,11-A,Math,68.3,69.1,75.0,Term 1
+187,Student_187,11-A,Science,67.4,58.4,75.0,Term 1
+187,Student_187,11-A,English,78.8,70.0,75.0,Term 1
+187,Student_187,11-A,Computer Science,83.9,76.9,75.0,Term 1
+187,Student_187,11-A,History,59.8,58.3,75.0,Term 1
+188,Student_188,11-B,Math,78.6,79.9,73.8,Term 1
+188,Student_188,11-B,Science,97.7,100.0,73.8,Term 1
+188,Student_188,11-B,English,86.5,85.6,73.8,Term 1
+188,Student_188,11-B,Computer Science,86.0,90.4,73.8,Term 1
+188,Student_188,11-B,History,79.1,88.1,73.8,Term 1
+189,Student_189,10-A,Math,63.2,60.9,87.9,Term 1
+189,Student_189,10-A,Science,58.6,60.9,87.9,Term 1
+189,Student_189,10-A,English,68.7,66.4,87.9,Term 1
+189,Student_189,10-A,Computer Science,60.5,69.9,87.9,Term 1
+189,Student_189,10-A,History,51.1,53.6,87.9,Term 1
+190,Student_190,10-B,Math,69.2,76.4,76.3,Term 1
+190,Student_190,10-B,Science,74.4,76.7,76.3,Term 1
+190,Student_190,10-B,English,81.1,76.1,76.3,Term 1
+190,Student_190,10-B,Computer Science,76.4,83.0,76.3,Term 1
+190,Student_190,10-B,History,89.4,89.6,76.3,Term 1
+191,Student_191,10-B,Math,79.5,84.5,78.5,Term 1
+191,Student_191,10-B,Science,62.9,68.0,78.5,Term 1
+191,Student_191,10-B,English,74.9,81.6,78.5,Term 1
+191,Student_191,10-B,Computer Science,73.2,70.8,78.5,Term 1
+191,Student_191,10-B,History,75.0,75.5,78.5,Term 1
+192,Student_192,11-B,Math,51.4,53.4,80.1,Term 1
+192,Student_192,11-B,Science,57.3,50.6,80.1,Term 1
+192,Student_192,11-B,English,53.4,59.0,80.1,Term 1
+192,Student_192,11-B,Computer Science,60.6,68.2,80.1,Term 1
+192,Student_192,11-B,History,61.3,52.8,80.1,Term 1
+193,Student_193,11-A,Math,59.9,53.6,80.3,Term 1
+193,Student_193,11-A,Science,59.4,61.1,80.3,Term 1
+193,Student_193,11-A,English,69.3,72.6,80.3,Term 1
+193,Student_193,11-A,Computer Science,67.3,66.5,80.3,Term 1
+193,Student_193,11-A,History,67.2,66.9,80.3,Term 1
+194,Student_194,10-B,Math,82.9,91.4,79.3,Term 1
+194,Student_194,10-B,Science,79.2,70.9,79.3,Term 1
+194,Student_194,10-B,English,81.4,78.1,79.3,Term 1
+194,Student_194,10-B,Computer Science,74.1,73.4,79.3,Term 1
+194,Student_194,10-B,History,95.6,89.2,79.3,Term 1
+195,Student_195,10-B,Math,71.0,67.4,70.4,Term 1
+195,Student_195,10-B,Science,68.8,78.1,70.4,Term 1
+195,Student_195,10-B,English,72.9,68.5,70.4,Term 1
+195,Student_195,10-B,Computer Science,83.0,87.8,70.4,Term 1
+195,Student_195,10-B,History,80.0,70.0,70.4,Term 1
+196,Student_196,10-A,Math,73.6,69.0,98.3,Term 1
+196,Student_196,10-A,Science,90.7,92.1,98.3,Term 1
+196,Student_196,10-A,English,87.0,88.7,98.3,Term 1
+196,Student_196,10-A,Computer Science,85.7,79.1,98.3,Term 1
+196,Student_196,10-A,History,91.0,96.8,98.3,Term 1
+197,Student_197,11-B,Math,,59.1,90.4,Term 1
+197,Student_197,11-B,Science,61.0,68.3,90.4,Term 1
+197,Student_197,11-B,English,,51.8,90.4,Term 1
+197,Student_197,11-B,Computer Science,54.8,65.3,90.4,Term 1
+197,Student_197,11-B,History,48.3,54.2,90.4,Term 1
+198,Student_198,11-B,Math,61.4,59.2,83.0,Term 1
+198,Student_198,11-B,Science,87.7,85.2,83.0,Term 1
+198,Student_198,11-B,English,74.4,73.9,83.0,Term 1
+198,Student_198,11-B,Computer Science,86.8,93.3,83.0,Term 1
+198,Student_198,11-B,History,,75.8,83.0,Term 1
+199,Student_199,11-B,Math,83.5,82.3,88.9,Term 1
+199,Student_199,11-B,Science,82.1,85.6,88.9,Term 1
+199,Student_199,11-B,English,72.8,70.9,88.9,Term 1
+199,Student_199,11-B,Computer Science,96.8,100.0,88.9,Term 1
+199,Student_199,11-B,History,72.2,66.6,88.9,Term 1
+200,Student_200,10-B,Math,77.6,81.3,86.5,Term 1
+200,Student_200,10-B,Science,80.8,74.6,86.5,Term 1
+200,Student_200,10-B,English,83.9,88.4,86.5,Term 1
+200,Student_200,10-B,Computer Science,70.9,71.1,86.5,Term 1
+200,Student_200,10-B,History,82.4,81.4,86.5,Term 1
